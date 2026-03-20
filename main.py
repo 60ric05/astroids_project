@@ -1,6 +1,6 @@
 import pygame
 def main():
-    print("Starting Asteroids with pygame version: VERSION")
+    print("Starting Asteroids with pygame version: {pygame.version.ver}")
 
 
 if __name__ == "__main__":
