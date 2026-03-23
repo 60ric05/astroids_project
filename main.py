@@ -40,7 +40,7 @@ def main():
                 if asteroid.collides_with(single_shot):
                      
                     log_event("asteroid_shot")
-                    asteroid.kill()
+                    asteroid.split()
                     single_shot.kill()
 
         for astroid in asteroids:
